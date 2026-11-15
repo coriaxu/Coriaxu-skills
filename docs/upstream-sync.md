@@ -2,7 +2,7 @@
 
 This file records the latest verified upstream snapshot used to refresh third-party skills in this repository.
 
-Last checked: 2026-11-09
+Last checked: 2026-11-16
 
 > Baseline note: the `Updated from` refs below describe the working-tree content each sync replaced, not the
 > previously committed content. Several 2026-08 syncs ran but were never committed, so a single commit can
@@ -10,20 +10,20 @@ Last checked: 2026-11-09
 
 | Local skill | Upstream | Ref used | Status / notes |
 |---|---|---|---|
-| `aihot` | https://aihot.virxact.com/aihot-skill/ | fetched 2026-11-09, sha256 `dfa82adb` | Updated public SKILL.md contact address and installed; service/data terms remain separate from the MIT Skill file |
-| `darwin-skill` | https://github.com/alchaincyf/darwin-skill | `8a8b6625` | Checked; first-party HEAD unchanged; no installation |
-| `dbs` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | First-party HEAD `69e6fab2` has v3.3.0 content, but not synced: the new 2026-11-02 license bars redistribution/packaging without written permission; repository and installed pre-change CC BY-NC 4.0 snapshot retained |
-| `dbs-content` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Checked; first-party HEAD `69e6fab2` has no managed content change; pre-change CC BY-NC 4.0 snapshot retained; no installation |
-| `dbs-diagnosis` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Checked; first-party HEAD `69e6fab2` has no managed content change; pre-change CC BY-NC 4.0 snapshot retained; no installation |
-| `dbskill-knowledge` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Checked; first-party HEAD `69e6fab2` has no managed content change; pre-change CC BY-NC 4.0 knowledge wrappers retained; no installation |
+| `aihot` | https://aihot.virxact.com/aihot-skill/ | fetched 2026-11-16, sha256 `dfa82adb` | Checked; public SKILL.md unchanged; no installation |
+| `darwin-skill` | https://github.com/alchaincyf/darwin-skill | `e7c0e665` | Updated to v3.0.1 and installed; upstream files include the 3.0 behavior-evaluation workflow |
+| `dbs` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | First-party HEAD `a60d5308` has v3.6.0 content, but not synced: the 2026-11-02 license bars redistribution/packaging without written permission; repository and installed pre-change CC BY-NC 4.0 snapshot retained |
+| `dbs-content` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Checked at first-party HEAD `a60d5308`; no managed content change; pre-change CC BY-NC 4.0 snapshot retained; no installation |
+| `dbs-diagnosis` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Checked at first-party HEAD `a60d5308`; no managed content change; pre-change CC BY-NC 4.0 snapshot retained; no installation |
+| `dbskill-knowledge` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Checked at first-party HEAD `a60d5308`; no managed content change; pre-change CC BY-NC 4.0 knowledge wrappers retained; no installation |
 | `luban-skill` | https://github.com/LearnPrompt/luban-skill | `cea2da33` | Checked; first-party HEAD unchanged; no installation |
-| `nuwa-skill` | https://github.com/alchaincyf/nuwa-skill | `fe037468` | First-party HEAD `5bb9b659` has newer content; not synced because installed SKILL.md and examples contain local rewrites. Repository snapshot and local customizations protected |
-| `obsidian-bases` | https://github.com/kepano/obsidian-skills | `3ccff533` | Checked; first-party HEAD unchanged; no installation |
-| `obsidian-markdown` | https://github.com/kepano/obsidian-skills | `3ccff533` | Checked; first-party HEAD unchanged; no installation |
+| `nuwa-skill` | https://github.com/alchaincyf/nuwa-skill | `fe037468` | First-party HEAD `73b6f2d0` has newer content; not synced because installed SKILL.md and examples contain local rewrites. Repository snapshot and local customizations protected |
+| `obsidian-bases` | https://github.com/kepano/obsidian-skills | `39812773` | Updated from relocated first-party `plugins/obsidian/skills/obsidian-bases/` and installed; attribution README and MIT LICENSE retained |
+| `obsidian-markdown` | https://github.com/kepano/obsidian-skills | `39812773` | Updated from relocated first-party `plugins/obsidian/skills/obsidian-markdown/` and installed; attribution README and MIT LICENSE retained |
 | `qiaomu-epub-book-generator` | https://github.com/joeseesun/qiaomu-epub-book-generator | `c558598b` | Checked; first-party HEAD unchanged; no installation |
-| `shuorenhua` | https://github.com/MrGeDiao/shuorenhua | `9b91ed94` | Updated and installed from first-party runtime directory `skills/shuorenhua/`: three runtime files plus unchanged root MIT LICENSE; prior development files remain available in the first-party repo and the run backup |
-| `web-access` | https://github.com/eze-is/web-access | `d173a759` | Updated from `2c8bf0e1` to v2.6.0 and installed; browser data-path support and frame handling added; local-only config.env preserved, first-use data migration not run |
-| `yao-meta-skill` | https://github.com/yaojingang/yao-meta-skill | `f5d8f681` | Checked; first-party HEAD unchanged; no installation |
+| `shuorenhua` | https://github.com/MrGeDiao/shuorenhua | `39809cea` | Updated to v2.7.0 revision-mode runtime files and installed; unchanged root MIT LICENSE retained |
+| `web-access` | https://github.com/eze-is/web-access | `d173a759` | Checked; first-party HEAD unchanged; no installation; local-only config.env retained |
+| `yao-meta-skill` | https://github.com/yaojingang/yao-meta-skill | `f5d8f681` | First-party HEAD `49ce5f23` has newer content; not synced because installed SKILL.md has a local description rewrite. Repository snapshot and local customization protected |
 
 Weekly managed pending-source item: `agent-review` (the Skill exists in this repository; a verified first-party URL is still missing).
 
@@ -93,3 +93,12 @@ Historical source leads outside this weekly automation: `guizang-html-ppt`, `gui
 - Synced and installed `aihot` and `shuorenhua` only. shuorenhua now uses the author's three-file runtime directory plus its unchanged root MIT LICENSE; prior development files remain in first-party Git, local Git history and the verified run backup at `/tmp/coriaxu-upstreams-20261109/backup`. Existing out-of-scope working-tree changes were preserved.
 - `git diff --check`, two frontmatter checks, targeted `install.sh --dry-run`, actual targeted installation, first-party content equality, repository-to-hub equality, and readback through all three shared entries passed. The author's full-source `automation/check_repo.py` passed 123 cases and 65 links before packaging; no model evaluation was run.
 - Updated README, CREDITS and origin-audit to distinguish the retained CC BY-NC 4.0 snapshot from the newly restricted dbskill upstream license.
+
+## 2026-11-16 verification
+
+- All 14 confirmed managed Skill entries and the pending-source entry exist. All 10 first-party sources were reachable. The run began on `main`, aligned with `origin/main`, with no historical unpushed commit. The public aihot SKILL.md SHA-256 is unchanged.
+- Found first-party managed content updates in `darwin-skill` (`8a8b6625` to `e7c0e665`), `dbs` (dbskill HEAD `69e6fab2` to `a60d5308`), `nuwa-skill` (`5bb9b659` to `73b6f2d0`), `obsidian-bases` and `obsidian-markdown` (obsidian-skills `3ccff533` to `39812773`), `shuorenhua` (`9b91ed94` to `39809cea`), and `yao-meta-skill` (`f5d8f681` to `49ce5f23`). The other three managed dbskill entries have no content change at the new HEAD.
+- Synced and installed only `darwin-skill`, `obsidian-bases`, `obsidian-markdown`, and `shuorenhua`. Obsidian's source directories moved under `plugins/obsidian/skills/`; only the two already-managed Skill directories were copied, preserving local attribution README and identical MIT LICENSE files. Darwin's removed files were replaced by the author's archive and current assets.
+- Did not sync `dbs` because the new license prohibits republishing or packaging without written permission; retained the previously licensed snapshot. Did not overwrite `nuwa-skill` or `yao-meta-skill` because their installed trees have local SKILL.md rewrites (and nuwa has other customized files).
+- Verified backups of the four pre-update repository and installed trees and this ledger under `/tmp/coriaxu-upstreams-20261116/backup` before writing. Existing out-of-scope working-tree edits were preserved.
+- `git diff --check`, four basic YAML frontmatter checks, first-party source equality, targeted installer dry run, actual installation, repository-to-hub equality, and readback through all three shared entries passed. Darwin Python syntax passed; shuorenhua's first-party structure check passed (123 cases / 70 links). No live model evaluation was run.
