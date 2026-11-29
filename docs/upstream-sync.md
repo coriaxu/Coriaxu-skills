@@ -2,24 +2,24 @@
 
 This file records the latest verified upstream snapshot used to refresh third-party skills in this repository.
 
-Last checked: 2026-11-23
+Last checked: 2026-11-30
 
 > Baseline note: the refs in the table identify the snapshots in this repository. When a newer upstream HEAD has identical managed files or could not be synced, the newer ref is recorded in the notes.
 
 | Local skill | Upstream | Ref used | Status / notes |
 |---|---|---|---|
-| `aihot` | https://aihot.virxact.com/aihot-skill/ | fetched 2026-11-23, sha256 `dfa82adb` | Checked; public SKILL.md unchanged |
-| `darwin-skill` | https://github.com/alchaincyf/darwin-skill | `5a8e633a` | Updated from `e7c0e665` to v3.0.2 and installed; tally reports missing ballots together and limits rerun suggestions to decision-changing cases |
-| `dbs` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | First-party HEAD advanced from `a60d5308` to `d322284a` (v3.8.0), with changes to the managed Skill and official names list. The current license still requires written permission for redistribution or packaging. Retained the pre-change CC BY-NC 4.0 snapshot |
-| `dbs-content` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Checked at `d322284a`; managed files unchanged since `a60d5308`. Retained the pre-change CC BY-NC 4.0 snapshot |
-| `dbs-diagnosis` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Checked at `d322284a`; managed files unchanged since `a60d5308`. Retained the pre-change CC BY-NC 4.0 snapshot |
-| `dbskill-knowledge` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Checked at `d322284a`; managed files unchanged since `a60d5308`. Retained the pre-change CC BY-NC 4.0 snapshot |
+| `aihot` | https://aihot.virxact.com/aihot-skill/ | fetched 2026-11-30, sha256 `815a1503` | Updated from `dfa82adb` and installed. The published instructions explain that curl needs `--compressed` to avoid HTTP 406 |
+| `darwin-skill` | https://github.com/alchaincyf/darwin-skill | `5a8e633a` | Checked; first-party HEAD unchanged at v3.0.2 |
+| `dbs` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | First-party HEAD advanced from `d322284a` to `be415227` (v3.9.1), with changes to a usage example and the official Skill names list. Redistribution or packaging still requires written permission. Retained the pre-change CC BY-NC 4.0 snapshot |
+| `dbs-content` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Checked at `be415227`; managed files unchanged since `d322284a`. Retained the pre-change CC BY-NC 4.0 snapshot |
+| `dbs-diagnosis` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Checked at `be415227`; managed files unchanged since `d322284a`. Retained the pre-change CC BY-NC 4.0 snapshot |
+| `dbskill-knowledge` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Checked at `be415227`; managed files unchanged since `d322284a`. Retained the pre-change CC BY-NC 4.0 snapshot |
 | `luban-skill` | https://github.com/LearnPrompt/luban-skill | `cea2da33` | Checked; first-party HEAD unchanged |
-| `nuwa-skill` | https://github.com/alchaincyf/nuwa-skill | `fe037468` | First-party HEAD advanced from `73b6f2d0` to `8944932e`, with changes to SKILL.md, the quality checker and documentation. Retained the repository and installed snapshots to protect local changes to SKILL.md, examples and other files |
-| `obsidian-bases` | https://github.com/kepano/obsidian-skills | `39812773` | Checked at new HEAD `b110b2f8`; managed files and license match the installed snapshot |
-| `obsidian-markdown` | https://github.com/kepano/obsidian-skills | `39812773` | Checked at new HEAD `b110b2f8`; managed files and license match the installed snapshot |
+| `nuwa-skill` | https://github.com/alchaincyf/nuwa-skill | `fe037468` | First-party HEAD remains `8944932e`. Retained the installed changes to SKILL.md, examples and other files |
+| `obsidian-bases` | https://github.com/kepano/obsidian-skills | `39812773` | Checked at new HEAD `9c9560a8`; managed files and license match the repository snapshot |
+| `obsidian-markdown` | https://github.com/kepano/obsidian-skills | `39812773` | Checked at new HEAD `9c9560a8`; managed files and license match the repository snapshot |
 | `qiaomu-epub-book-generator` | https://github.com/joeseesun/qiaomu-epub-book-generator | `c558598b` | Checked; first-party HEAD unchanged |
-| `shuorenhua` | https://github.com/MrGeDiao/shuorenhua | `709acdd7` | Updated from `39809cea` to v2.7.1 and installed; revised rules preserve regional usage and clarify how to present partial deletions |
+| `shuorenhua` | https://github.com/MrGeDiao/shuorenhua | `709acdd7` | Checked; first-party HEAD unchanged at v2.7.1 |
 | `web-access` | https://github.com/eze-is/web-access | `d173a759` | Checked; first-party HEAD unchanged |
 | `yao-meta-skill` | https://github.com/yaojingang/yao-meta-skill | `f5d8f681` | First-party HEAD remains `49ce5f23`; the previously identified update remains pending to protect the local SKILL.md rewrite |
 
@@ -108,3 +108,10 @@ Historical source leads outside this weekly automation: `guizang-html-ppt`, `gui
 - Synced and installed `darwin-skill` and `shuorenhua`. The dbskill license and the installed local changes in `nuwa-skill` and `yao-meta-skill` continue to prevent automatic replacement.
 - Verified the previous repository and installed trees and ledger backups before writing. Both updated Skills passed `git diff --check`, basic YAML frontmatter checks, first-party file comparison, targeted installer dry run, installation and post-install tree comparison. The three existing shared entries could read both Skills. The Darwin Python file also passed syntax validation.
 - The run began on `main` aligned with fetched `origin/main`, with no historical unpushed commits.
+
+## 2026-11-30 verification
+
+- Confirmed all 14 managed Skills against the 10 first-party sources. Only aihot and dbs changed since the previous check. Obsidian's HEAD advanced with identical managed files and license. The pending-source Skill `agent-review` still exists.
+- Synced and installed only aihot. The current dbskill license still requires written permission for republication or packaging. Retained the previously licensed dbs snapshot and the installed local customizations in nuwa-skill and yao-meta-skill.
+- Verified the pre-update repository and installed backups and the previous ledger before writing. The diff check, YAML frontmatter, first-party byte comparison, targeted installer dry run and real installation, installed tree comparison, and three shared entry readbacks passed. The example AIHOT request with `--compressed` returned HTTP 200.
+- The run began on `main`, aligned with fetched `origin/main`, with no historical unpushed commits. Pre-existing changes outside the updated paths were preserved.
