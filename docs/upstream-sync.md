@@ -2,24 +2,24 @@
 
 This file records the latest verified upstream snapshot used to refresh third-party skills in this repository.
 
-Last checked: 2026-11-30
+Last checked: 2026-12-07
 
 > Baseline note: the refs in the table identify the snapshots in this repository. When a newer upstream HEAD has identical managed files or could not be synced, the newer ref is recorded in the notes.
 
 | Local skill | Upstream | Ref used | Status / notes |
 |---|---|---|---|
-| `aihot` | https://aihot.virxact.com/aihot-skill/ | fetched 2026-11-30, sha256 `815a1503` | Updated from `dfa82adb` and installed. The published instructions explain that curl needs `--compressed` to avoid HTTP 406 |
-| `darwin-skill` | https://github.com/alchaincyf/darwin-skill | `5a8e633a` | Checked; first-party HEAD unchanged at v3.0.2 |
-| `dbs` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | First-party HEAD advanced from `d322284a` to `be415227` (v3.9.1), with changes to a usage example and the official Skill names list. Redistribution or packaging still requires written permission. Retained the pre-change CC BY-NC 4.0 snapshot |
-| `dbs-content` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Checked at `be415227`; managed files unchanged since `d322284a`. Retained the pre-change CC BY-NC 4.0 snapshot |
-| `dbs-diagnosis` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Checked at `be415227`; managed files unchanged since `d322284a`. Retained the pre-change CC BY-NC 4.0 snapshot |
-| `dbskill-knowledge` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Checked at `be415227`; managed files unchanged since `d322284a`. Retained the pre-change CC BY-NC 4.0 snapshot |
+| `aihot` | https://aihot.virxact.com/aihot-skill/ | fetched 2026-12-07, sha256 `815a1503` | Published content unchanged |
+| `darwin-skill` | https://github.com/alchaincyf/darwin-skill | `98268639` | Synced and installed from `5a8e633a`. Updated guide and author links in both READMEs only |
+| `dbs` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | HEAD advanced from `be415227` to `bc281d0e` (v4.1.0). Version and official Skill list changed. Retained CC BY-NC 4.0 snapshot because newer terms require written redistribution permission |
+| `dbs-content` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Checked at `bc281d0e`. Managed files unchanged since `be415227`. Retained CC BY-NC 4.0 snapshot |
+| `dbs-diagnosis` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Checked at `bc281d0e`. Managed files unchanged since `be415227`. Retained CC BY-NC 4.0 snapshot |
+| `dbskill-knowledge` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Checked at `bc281d0e`. Managed files unchanged since `be415227`. Retained CC BY-NC 4.0 snapshot |
 | `luban-skill` | https://github.com/LearnPrompt/luban-skill | `cea2da33` | Checked; first-party HEAD unchanged |
-| `nuwa-skill` | https://github.com/alchaincyf/nuwa-skill | `fe037468` | First-party HEAD remains `8944932e`. Retained the installed changes to SKILL.md, examples and other files |
-| `obsidian-bases` | https://github.com/kepano/obsidian-skills | `39812773` | Checked at new HEAD `9c9560a8`; managed files and license match the repository snapshot |
-| `obsidian-markdown` | https://github.com/kepano/obsidian-skills | `39812773` | Checked at new HEAD `9c9560a8`; managed files and license match the repository snapshot |
+| `nuwa-skill` | https://github.com/alchaincyf/nuwa-skill | `fe037468` | HEAD advanced from `8944932e` to `03081bf8`. Both upstream README.md and README_EN.md overlap installed differences. Kept local files intact |
+| `obsidian-bases` | https://github.com/kepano/obsidian-skills | `39812773` | First-party HEAD unchanged at `9c9560a8`. Managed files and license match the repository snapshot |
+| `obsidian-markdown` | https://github.com/kepano/obsidian-skills | `39812773` | First-party HEAD unchanged at `9c9560a8`. Managed files and license match the repository snapshot |
 | `qiaomu-epub-book-generator` | https://github.com/joeseesun/qiaomu-epub-book-generator | `c558598b` | Checked; first-party HEAD unchanged |
-| `shuorenhua` | https://github.com/MrGeDiao/shuorenhua | `709acdd7` | Checked; first-party HEAD unchanged at v2.7.1 |
+| `shuorenhua` | https://github.com/MrGeDiao/shuorenhua | `4eb81b4c` | Synced and installed v2.8.0 from `709acdd7`. Revision instructions now cover editing local files and undoing selected changes |
 | `web-access` | https://github.com/eze-is/web-access | `d173a759` | Checked; first-party HEAD unchanged |
 | `yao-meta-skill` | https://github.com/yaojingang/yao-meta-skill | `f5d8f681` | First-party HEAD remains `49ce5f23`; the previously identified update remains pending to protect the local SKILL.md rewrite |
 
@@ -115,3 +115,10 @@ Historical source leads outside this weekly automation: `guizang-html-ppt`, `gui
 - Synced and installed only aihot. The current dbskill license still requires written permission for republication or packaging. Retained the previously licensed dbs snapshot and the installed local customizations in nuwa-skill and yao-meta-skill.
 - Verified the pre-update repository and installed backups and the previous ledger before writing. The diff check, YAML frontmatter, first-party byte comparison, targeted installer dry run and real installation, installed tree comparison, and three shared entry readbacks passed. The example AIHOT request with `--compressed` returned HTTP 200.
 - The run began on `main`, aligned with fetched `origin/main`, with no historical unpushed commits. Pre-existing changes outside the updated paths were preserved.
+
+## 2026-12-07 verification
+
+- All 10 first-party sources were reachable. Four of 14 managed Skills changed since the prior check. Only agent-review still lacks a confirmed source in the weekly list.
+- Synced darwin-skill documentation and shuorenhua revision guidance. Protected installed nuwa-skill edits and kept dbs at its earlier licensed snapshot. The previously deferred yao-meta-skill rewrite remains intact.
+- Verified backups, upstream file equality, diff hygiene, YAML frontmatter, targeted dry run and installation, installed tree equality and readability through all three shared entries.
+- Started aligned with origin/main at 971baab with no unpushed commits. Preserved unrelated working tree changes.
