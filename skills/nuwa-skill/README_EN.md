@@ -7,13 +7,13 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-Standard-green)](https://agentskills.io)
 [![skills.sh](https://img.shields.io/badge/skills.sh-Compatible-blue)](https://skills.sh)
-[![Multi-Runtime](https://img.shields.io/badge/Runtime-Claude%20Code%20·%20Codex%20·%20Cursor%20·%20OpenClaw%20·%20Hermes-blueviolet)](#install)
+[![Multi-Runtime](https://img.shields.io/badge/Runtime-Claude%20Code%20·%20Codex%20·%20Cursor%20·%20OpenClaw%20·%20Hermes%20·%20DeepSeek%20Harness-blueviolet)](#install)
 
 <br>
 
 **Nuwa distills the thinking of anyone — let Musk, Naval, Munger, and Feynman work for you.**
 
-<sub>Built on the open [Agent Skills](https://agentskills.io) standard. Runs in Claude Code, Codex, Cursor, OpenClaw, Hermes Agent, CodeBuddy, Workbuddy, Gemini CLI, OpenCode, and 50+ skills-compatible runtimes.</sub>
+<sub>Built on the open [Agent Skills](https://agentskills.io) standard. Runs in Claude Code, Codex, Cursor, OpenClaw, Hermes Agent, CodeBuddy, Workbuddy, Gemini CLI, OpenCode, DeepSeek Harness, and 50+ skills-compatible runtimes.</sub>
 
 <br>
 
@@ -30,6 +30,8 @@ Just input a name — Nuwa handles research, extraction, and validation automati
 [中文](README.md) · [日本語](README_JA.md) · [한국어](README_KO.md) · [Español](README_ES.md)
 
 </div>
+
+> 🌐 **Official Guide, Examples & Quick Install**: [English Guide →](https://www.huasheng.ai/en/skills/nuwa-skill/?utm_source=github&utm_medium=readme&utm_campaign=nuwa-skill) | [中文指南 →](https://www.huasheng.ai/skills/nuwa-skill/?utm_source=github&utm_medium=readme&utm_campaign=nuwa-skill)
 
 ---
 
@@ -96,6 +98,7 @@ It auto-detects your runtime and places the skill in the correct directory. Add 
 | Codex CLI | `~/.codex/skills/nuwa-skill/` |
 | Cursor | `~/.cursor/skills/nuwa-skill/` |
 | OpenClaw | `~/.openclaw/workspace/skills/nuwa-skill/` |
+| DeepSeek Harness | `~/.dsh/skills/nuwa-skill/` |
 | Hermes Agent | run `tools/install_hermes_skill.py` |
 | Any other | clone into that runtime's `skills/` directory |
 
@@ -104,6 +107,16 @@ git clone https://github.com/alchaincyf/nuwa-skill <path-above>
 ```
 
 </details>
+
+### DeepSeek Harness plugin
+
+Nuwa is also a [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) plugin. Add it to a profile (`web` here) with one command, then restart DSH:
+
+```bash
+dsh plugin --profile web add github:alchaincyf/nuwa-skill
+```
+
+Remove with `dsh plugin --profile web remove huashu-nuwa`. Person skills distilled inside DSH are written to the project's `.dsh/skills/`, where DSH loads them automatically.
 
 ### Option 3: Use as a reference (no runtime needed)
 
@@ -207,17 +220,21 @@ Full rules in [CONTRIBUTING.md](CONTRIBUTING.md). For existing community collect
 
 ## How It Works
 
-Input a name, and Nuwa does four things:
+Input a name, and Nuwa does five things:
 
-**1. Six parallel research streams** — writings, podcasts/interviews, social media, critic perspectives, decision records, life timeline. 6 agents running simultaneously, each archived.
+**1. Write a prior snapshot first** — before any research, write down what the model already knows about the person without looking anything up. Research then hunts for only three things: what overturns the snapshot, what goes deeper, and what is missing from it. Anything the model could already answer takes up no room in the skill.
 
-**2. Triple-verification extraction** — a claim must pass three tests before being recorded as a mental model: appears across 2+ domains (not a one-off statement), can predict positions on new questions (has predictive power), not something any smart person would think (has exclusivity). All three required.
+**2. Collect and seal** — writings, podcasts/interviews, social media, critic perspectives, decision records, life timeline, each archived. A set of the person's real decisions and complete answers is sealed away from the extraction step and kept as exam questions for the end.
 
-**3. Build the skill** — 3–7 mental models + 5–10 decision heuristics + expression DNA + values & anti-patterns + honest limits, written into SKILL.md.
+**3. Extract** — 5–8 moves (what the person concretely does when facing a type of problem), 3–7 mental models, decision heuristics, sourced case cards, at least 2 common misreadings, voice, tensions and limits. Mental models still pass triple verification: appears across 2+ domains, predicts positions on new questions, not something any smart person would think.
 
-**4. Quality validation** — test with 3 questions the person publicly answered; the direction must match. Then test with 1 question they never addressed; the skill should show appropriate uncertainty rather than false confidence.
+**4. Shape** — three layers: a SKILL.md of at most 350 lines, a casebook at `references/casebook.md`, and a quote bank at `references/voice.md`. Every skill carries seven runtime rules, such as "absent from the material does not mean the person never said it" and "keep real quotes and extrapolation apart".
 
-Full methodology in `references/extraction-framework.md`.
+**5. Validate** — blind tests by independent agents: the same task questions answered with and without the skill, graded by a judge who does not know which is which, plus the sealed questions and boundary questions. Results go into FIDELITY.md, losses included.
+
+Two ways to run it: stronger models work freely against each step's pass criteria; lighter models follow the playbooks in `references/` step by step. Skills built with v1.x can be upgraded ("upgrade the X skill"); if the research files are still there, no new research is needed. Under `examples/`, the Munger and Steve Jobs skills have been upgraded to v2; the rest are still in v1 format.
+
+Method details live in `references/`: `research-playbook.md` (collection), `extraction-framework.md` (extraction), `validation-playbook.md` (validation).
 
 ---
 
@@ -228,6 +245,8 @@ nuwa-skill/
 ├── SKILL.md                    # Nuwa herself
 ├── references/
 │   ├── extraction-framework.md # Extraction methodology (read this for depth)
+│   ├── research-playbook.md / validation-playbook.md / diagnose-playbook.md
+│   ├── special-cases.md / fidelity-scorecard.md
 │   └── skill-template.md       # Template for generating skills
 └── examples/
     ├── naval-perspective/       # Naval full example + research data
