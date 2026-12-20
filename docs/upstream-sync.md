@@ -2,24 +2,24 @@
 
 This file records the latest verified upstream snapshot used to refresh third-party skills in this repository.
 
-Last checked: 2026-12-14
+Last checked: 2026-12-21
 
 > Baseline note: the refs in the table identify the snapshots in this repository. When a newer upstream HEAD has identical managed files or could not be synced, the newer ref is recorded in the notes.
 
 | Local skill | Upstream | Ref used | Status / notes |
 |---|---|---|---|
-| `aihot` | https://aihot.virxact.com/aihot-skill/ | fetched 2026-12-14, sha256 `815a1503` | Published content unchanged |
-| `darwin-skill` | https://github.com/alchaincyf/darwin-skill | `92669bde` | Synced and installed v3.0.3 from 98268639. Recognizes Spanish, French and Portuguese trigger phrases and reduces TODO false positives. |
-| `dbs` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | First-party bc281d0e to 785aea36 (v4.5.0). Version and official candidate list changed. Redistribution requires written permission. Public CC BY-NC 4.0 snapshot retained. Installed customized v4.1.0 preserved. |
-| `dbs-content` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Managed files unchanged from bc281d0e to 785aea36. Retained CC BY-NC 4.0 snapshot. |
-| `dbs-diagnosis` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Managed files unchanged from bc281d0e to 785aea36. Retained CC BY-NC 4.0 snapshot. |
-| `dbskill-knowledge` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Managed files unchanged from bc281d0e to 785aea36. Retained CC BY-NC 4.0 snapshot. |
+| `aihot` | https://aihot.virxact.com/aihot-skill/ | fetched 2026-12-21, sha256 `815a1503` | Published content unchanged |
+| `darwin-skill` | https://github.com/alchaincyf/darwin-skill | `92669bde` | First-party HEAD unchanged. |
+| `dbs` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | First-party 785aea36 to 25569384 (v4.8.0). Version and candidate list changed. Redistribution requires written permission. Kept the CC BY-NC 4.0 snapshot and customized local v4.1.0. |
+| `dbs-content` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Managed files unchanged from 785aea36 to 25569384. Retained CC BY-NC 4.0 snapshot. |
+| `dbs-diagnosis` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Managed files unchanged from 785aea36 to 25569384. Retained CC BY-NC 4.0 snapshot. |
+| `dbskill-knowledge` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Managed files unchanged from 785aea36 to 25569384. Retained CC BY-NC 4.0 snapshot. |
 | `luban-skill` | https://github.com/LearnPrompt/luban-skill | `cea2da33` | Checked; first-party HEAD unchanged |
-| `nuwa-skill` | https://github.com/alchaincyf/nuwa-skill | `03081bf8` | First-party HEAD f6bd92f9 changes English and Chinese READMEs only. Deferred under the local customization rule. Installed trigger descriptions and research instructions retained. |
-| `obsidian-bases` | https://github.com/kepano/obsidian-skills | `39812773` | First-party HEAD unchanged at `9c9560a8`. Managed files and license match the repository snapshot |
-| `obsidian-markdown` | https://github.com/kepano/obsidian-skills | `39812773` | First-party HEAD unchanged at `9c9560a8`. Managed files and license match the repository snapshot |
+| `nuwa-skill` | https://github.com/alchaincyf/nuwa-skill | `03081bf8` | First-party HEAD unchanged at f6bd92f9. README update still deferred to preserve custom triggers and research instructions. |
+| `obsidian-bases` | https://github.com/kepano/obsidian-skills | `43d0e1fa` | Synced and installed from 39812773. Adds summary formulas, arithmetic operators, random() and YAML quoting guidance. |
+| `obsidian-markdown` | https://github.com/kepano/obsidian-skills | `43d0e1fa` | Synced and installed from 39812773. Follows vault settings for links, attachments, note location, templates and daily notes. |
 | `qiaomu-epub-book-generator` | https://github.com/joeseesun/qiaomu-epub-book-generator | `c558598b` | Checked; first-party HEAD unchanged |
-| `shuorenhua` | https://github.com/MrGeDiao/shuorenhua | `7e4f6e6a` | Synced and installed v3.0.0 from 4eb81b4c. Adds drafting from source material, project preferences and grouped revisions. |
+| `shuorenhua` | https://github.com/MrGeDiao/shuorenhua | `7e4f6e6a` | First-party HEAD unchanged. |
 | `web-access` | https://github.com/eze-is/web-access | `d173a759` | Checked; first-party HEAD unchanged |
 | `yao-meta-skill` | https://github.com/yaojingang/yao-meta-skill | `f5d8f681` | First-party HEAD remains `49ce5f23`; the previously identified update remains pending to protect the local SKILL.md rewrite |
 
@@ -134,3 +134,10 @@ Historical source leads outside this weekly automation: `guizang-html-ppt`, `gui
 - Synced and installed darwin-skill and shuorenhua. Verified backups, first-party content equality, YAML frontmatter, diff hygiene, targeted installer dry run and installation, installed tree equality, and readability via all three existing shared entries. Darwin's Python script passed syntax validation.
 - Deferred nuwa-skill to preserve its installed customizations. Deferred dbs under the current distribution terms and protected its customized personal install. No new upstream changes in yao-meta-skill; the previously deferred local rewrite remains intact.
 - Started on main aligned with origin/main at eb0bc119. Existing unrelated edits were preserved.
+
+## 2026-12-21 verification
+
+- Verified 14 managed Skills at 10 first-party sources. Three changed since December 14. The source for agent-review remains pending.
+- Both Obsidian trees under plugins/obsidian/skills changed since 9c9560a8. Verified the previous installation before backup and sync. Preserved attribution and verified the MIT license and references. YAML frontmatter, the custom summary example, targeted dry run and installation, directory comparisons and three shared entry checks passed.
+- Skipped dbs under the upstream redistribution terms and local customization rule. No new changes to nuwa-skill or yao-meta-skill. Prior deferrals remain in effect.
+- Started on main aligned with origin/main at 3ded1160. Preserved unrelated working-tree edits.
