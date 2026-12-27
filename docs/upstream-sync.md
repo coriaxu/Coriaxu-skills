@@ -2,24 +2,24 @@
 
 This file records the latest verified upstream snapshot used to refresh third-party skills in this repository.
 
-Last checked: 2026-12-21
+Last checked: 2026-12-28
 
 > Baseline note: the refs in the table identify the snapshots in this repository. When a newer upstream HEAD has identical managed files or could not be synced, the newer ref is recorded in the notes.
 
 | Local skill | Upstream | Ref used | Status / notes |
 |---|---|---|---|
-| `aihot` | https://aihot.virxact.com/aihot-skill/ | fetched 2026-12-21, sha256 `815a1503` | Published content unchanged |
-| `darwin-skill` | https://github.com/alchaincyf/darwin-skill | `92669bde` | First-party HEAD unchanged. |
-| `dbs` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | First-party 785aea36 to 25569384 (v4.8.0). Version and candidate list changed. Redistribution requires written permission. Kept the CC BY-NC 4.0 snapshot and customized local v4.1.0. |
-| `dbs-content` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Managed files unchanged from 785aea36 to 25569384. Retained CC BY-NC 4.0 snapshot. |
-| `dbs-diagnosis` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Managed files unchanged from 785aea36 to 25569384. Retained CC BY-NC 4.0 snapshot. |
-| `dbskill-knowledge` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Managed files unchanged from 785aea36 to 25569384. Retained CC BY-NC 4.0 snapshot. |
+| `aihot` | https://aihot.virxact.com/aihot-skill/ | fetched 2026-12-21, sha256 `815a1503` | Could not verify the first-party page on 2026-12-28. TLS handshake failed on repeat requests. Kept the last verified copy. |
+| `darwin-skill` | https://github.com/alchaincyf/darwin-skill | `753ad572` | Synced and installed v3.1.0 from 92669bde. Tightens blind verdict checks and prints next steps. |
+| `dbs` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Upstream 25569384 to d102fa09 (v5.1.0). Version and candidate list changed. Written permission required for redistribution. Retained CC BY-NC 4.0 snapshot and customized local v4.1.0. |
+| `dbs-content` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Managed files unchanged from 25569384 to d102fa09. Retained CC BY-NC 4.0 snapshot. |
+| `dbs-diagnosis` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Managed files unchanged from 25569384 to d102fa09. Retained CC BY-NC 4.0 snapshot. |
+| `dbskill-knowledge` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Managed files unchanged from 25569384 to d102fa09. Retained CC BY-NC 4.0 snapshot. |
 | `luban-skill` | https://github.com/LearnPrompt/luban-skill | `cea2da33` | Checked; first-party HEAD unchanged |
-| `nuwa-skill` | https://github.com/alchaincyf/nuwa-skill | `03081bf8` | First-party HEAD unchanged at f6bd92f9. README update still deferred to preserve custom triggers and research instructions. |
-| `obsidian-bases` | https://github.com/kepano/obsidian-skills | `43d0e1fa` | Synced and installed from 39812773. Adds summary formulas, arithmetic operators, random() and YAML quoting guidance. |
-| `obsidian-markdown` | https://github.com/kepano/obsidian-skills | `43d0e1fa` | Synced and installed from 39812773. Follows vault settings for links, attachments, note location, templates and daily notes. |
+| `nuwa-skill` | https://github.com/alchaincyf/nuwa-skill | `03081bf8` | Upstream f6bd92f9 to 27dbc718 (v2.0.3). Adds speaker attribution guidance and updates subtitle processing. Skipped to preserve custom research instructions and 16 example triggers. |
+| `obsidian-bases` | https://github.com/kepano/obsidian-skills | `43d0e1fa` | First-party HEAD unchanged. |
+| `obsidian-markdown` | https://github.com/kepano/obsidian-skills | `43d0e1fa` | First-party HEAD unchanged. |
 | `qiaomu-epub-book-generator` | https://github.com/joeseesun/qiaomu-epub-book-generator | `c558598b` | Checked; first-party HEAD unchanged |
-| `shuorenhua` | https://github.com/MrGeDiao/shuorenhua | `7e4f6e6a` | First-party HEAD unchanged. |
+| `shuorenhua` | https://github.com/MrGeDiao/shuorenhua | `74358ec3` | Synced and installed v3.0.1 from 7e4f6e6a. Avoids inventing author experiences and changing who performed an action. |
 | `web-access` | https://github.com/eze-is/web-access | `d173a759` | Checked; first-party HEAD unchanged |
 | `yao-meta-skill` | https://github.com/yaojingang/yao-meta-skill | `f5d8f681` | First-party HEAD remains `49ce5f23`; the previously identified update remains pending to protect the local SKILL.md rewrite |
 
@@ -141,3 +141,10 @@ Historical source leads outside this weekly automation: `guizang-html-ppt`, `gui
 - Both Obsidian trees under plugins/obsidian/skills changed since 9c9560a8. Verified the previous installation before backup and sync. Preserved attribution and verified the MIT license and references. YAML frontmatter, the custom summary example, targeted dry run and installation, directory comparisons and three shared entry checks passed.
 - Skipped dbs under the upstream redistribution terms and local customization rule. No new changes to nuwa-skill or yao-meta-skill. Prior deferrals remain in effect.
 - Started on main aligned with origin/main at 3ded1160. Preserved unrelated working-tree edits.
+
+## 2026-12-28 verification
+
+- Checked 14 managed entries. Nine GitHub sources responded. The AI HOT page failed TLS negotiation. Four Skills changed since December 21, nine were unchanged and one remains unverified. The source for agent-review is still pending.
+- Backed up and updated darwin-skill and shuorenhua. Verified upstream files, YAML frontmatter, script syntax, targeted dry run and install, all 53 installed files and three existing shared entries. Darwin's static check reported no errors. Its trigger warning for shuorenhua was checked against the explicit Chinese examples in the description.
+- Skipped nuwa-skill and dbs to protect local changes and respect redistribution terms. The previously deferred yao-meta-skill rewrite remains untouched.
+- Started on main aligned with origin/main at a0eb20a4. Preserved unrelated edits.
