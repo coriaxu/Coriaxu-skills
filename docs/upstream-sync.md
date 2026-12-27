@@ -15,7 +15,7 @@ Last checked: 2026-12-28
 | `dbs-diagnosis` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Managed files unchanged from 25569384 to d102fa09. Retained CC BY-NC 4.0 snapshot. |
 | `dbskill-knowledge` | https://github.com/dontbesilent2025/dbskill | `bab93c03` | Managed files unchanged from 25569384 to d102fa09. Retained CC BY-NC 4.0 snapshot. |
 | `luban-skill` | https://github.com/LearnPrompt/luban-skill | `cea2da33` | Checked; first-party HEAD unchanged |
-| `nuwa-skill` | https://github.com/alchaincyf/nuwa-skill | `03081bf8` | Upstream f6bd92f9 to 27dbc718 (v2.0.3). Adds speaker attribution guidance and updates subtitle processing. Skipped to preserve custom research instructions and 16 example triggers. |
+| `nuwa-skill` | https://github.com/alchaincyf/nuwa-skill | `27dbc718` | Synced v2.0.3 from 03081bf8. Adds speaker attribution guidance and fixes dropped subtitle text. Verified local customizations separately. |
 | `obsidian-bases` | https://github.com/kepano/obsidian-skills | `43d0e1fa` | First-party HEAD unchanged. |
 | `obsidian-markdown` | https://github.com/kepano/obsidian-skills | `43d0e1fa` | First-party HEAD unchanged. |
 | `qiaomu-epub-book-generator` | https://github.com/joeseesun/qiaomu-epub-book-generator | `c558598b` | Checked; first-party HEAD unchanged |
@@ -148,3 +148,8 @@ Historical source leads outside this weekly automation: `guizang-html-ppt`, `gui
 - Backed up and updated darwin-skill and shuorenhua. Verified upstream files, YAML frontmatter, script syntax, targeted dry run and install, all 53 installed files and three existing shared entries. Darwin's static check reported no errors. Its trigger warning for shuorenhua was checked against the explicit Chinese examples in the description.
 - Skipped nuwa-skill and dbs to protect local changes and respect redistribution terms. The previously deferred yao-meta-skill rewrite remains untouched.
 - Started on main aligned with origin/main at a0eb20a4. Preserved unrelated edits.
+
+## 2026-12-28 Nuwa follow-up
+
+- Updated Nuwa after the weekly check. Matched all 188 managed upstream files apart from whitespace cleanup. Archived the 14 retired upstream promotional files outside the repository.
+- Preserved the local entry description, conditional research review and all 15 example descriptions. Verified the shared entries, both v2 example structures, and SRT and WebVTT conversion with numeric dialogue and inline labels.

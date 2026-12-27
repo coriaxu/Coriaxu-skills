@@ -85,6 +85,8 @@ Or use the universal CLI installer ([vercel-labs/skills](https://github.com/verc
 npx skills add alchaincyf/nuwa-skill
 ```
 
+> **One source**: install only from `alchaincyf/nuwa-skill` on GitHub. Skills with the same name under other accounts are not published by me, and I have not reviewed them.
+
 It auto-detects your runtime and places the skill in the correct directory. Add `-a claude-code` / `-a codex` / `-a cursor` / `-a openclaw` to target a specific runtime.
 
 ### Option 2: Manual install
@@ -99,11 +101,11 @@ It auto-detects your runtime and places the skill in the correct directory. Add 
 | Cursor | `~/.cursor/skills/nuwa-skill/` |
 | OpenClaw | `~/.openclaw/workspace/skills/nuwa-skill/` |
 | DeepSeek Harness | `~/.dsh/skills/nuwa-skill/` |
-| Hermes Agent | run `tools/install_hermes_skill.py` |
+| Hermes Agent | `~/.hermes/skills/nuwa-skill/` |
 | Any other | clone into that runtime's `skills/` directory |
 
 ```bash
-git clone https://github.com/alchaincyf/nuwa-skill <path-above>
+git clone --depth 1 https://github.com/alchaincyf/nuwa-skill <path-above>
 ```
 
 </details>
@@ -201,7 +203,7 @@ Nuwa has already distilled 14 people + 1 topic. Each is a standalone, ready-to-i
 
 Person skills distill how one mind thinks; the topic skill distills a field's methodology. Every repo ships with full research data and example conversations.
 
-🧪 **Fidelity scorecard**: all 15 official skills passed independent dual-agent blind testing (stance consistency / style recognizability / edge honesty / source transparency / structural completeness; methodology in [references/fidelity-scorecard.md](references/fidelity-scorecard.md)), **all grade A (≥85)**. Scores: MrBeast/Naval/Taleb/Jobs/Karpathy/Paul Graham/Zhang Xuefeng 97 · Munger/Feynman/X Mentor 96 · Trump 95 · Ilya 94 · Zhang Yiming 93 · Sun Yuchen 91 · Musk 89. Full scorecard in each skill's `FIDELITY.md`.
+🧪 **Fidelity scorecard**: 13 of the 15 official skills passed independent dual-agent blind testing and have a total score (stance consistency / style recognizability / edge honesty / source transparency / structural completeness; methodology in [references/fidelity-scorecard.md](references/fidelity-scorecard.md)), **all 13 grade A (≥85)**. Scores: MrBeast/Naval/Taleb/Karpathy/Paul Graham/Zhang Xuefeng 97 · Feynman/X Mentor 96 · Trump 95 · Ilya 94 · Zhang Yiming 93 · Sun Yuchen 91 · Musk 89. Jobs and Munger were re-tested for v2 in a blind three-way comparison (no skill / old version / new version), which gives no 100-point total. Full scorecard in each skill's `FIDELITY.md`.
 
 Want someone not on the list? Install Nuwa and just say "distill XXX".
 
@@ -307,3 +309,5 @@ MIT — use it, modify it, build with it.
 MIT License © [Huashu](https://github.com/alchaincyf)
 
 </div>
+
+**More from Huashu:** [Bird Album](https://birdalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=footer-nuwa-skill), an illustration of every bird species · [Sea Album](https://seaalbum.com/en/?utm_source=github&utm_medium=readme&utm_campaign=footer-nuwa-skill), sea creatures by color and type · [All projects](https://www.huasheng.ai/works/?utm_source=github&utm_medium=readme&utm_campaign=footer-nuwa-skill)
